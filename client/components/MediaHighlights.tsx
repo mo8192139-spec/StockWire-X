@@ -9,7 +9,7 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Play, Clock, Eye, ExternalLink, Volume2 } from "lucide-react";
+import { Play, Clock, Eye, ExternalLink, Volume2, Youtube, Music, Linkedin, Video } from "lucide-react";
 import { useBrand } from "@/lib/brand-tokens";
 
 interface MediaItem {
@@ -83,13 +83,13 @@ const MediaHighlights: React.FC<MediaHighlightsProps> = ({
   const getPlatformIcon = (platform: string) => {
     switch (platform) {
       case "YouTube":
-        return "📺";
+        return <Youtube className="w-4 h-4" aria-hidden />;
       case "TikTok":
-        return "🎵";
+        return <Music className="w-4 h-4" aria-hidden />;
       case "LinkedIn":
-        return "💼";
+        return <Linkedin className="w-4 h-4" aria-hidden />;
       default:
-        return "🎬";
+        return <Video className="w-4 h-4" aria-hidden />;
     }
   };
 
@@ -156,11 +156,9 @@ const MediaHighlights: React.FC<MediaHighlightsProps> = ({
                         {/* Platform Badge */}
                         <div className="absolute top-3 left-3">
                           <Badge
-                            className={`${getPlatformColor(item.platform)} text-white border-0`}
+                            className={`${getPlatformColor(item.platform)} text-white border-0 flex items-center gap-1`}
                           >
-                            <span className="mr-1">
-                              {getPlatformIcon(item.platform)}
-                            </span>
+                            {getPlatformIcon(item.platform)}
                             {item.platform}
                           </Badge>
                         </div>
