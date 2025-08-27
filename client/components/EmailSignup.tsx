@@ -248,7 +248,7 @@ const EmailSignupForm: React.FC<EmailSignupFormProps> = ({
               </FormLabel>
               <FormControl>
                 <div className="relative group">
-                  <User className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5 transition-colors group-focus-within:text-brand-orange" />
+                  <User className="absolute left-4 top-1/2 transform -translate-y-1/2 text-navy-1/60 w-5 h-5 transition-colors group-focus-within:text-brand-orange" />
                   <Input
                     {...field}
                     placeholder="Enter your full name"
@@ -272,7 +272,7 @@ const EmailSignupForm: React.FC<EmailSignupFormProps> = ({
               </FormLabel>
               <FormControl>
                 <div className="relative group">
-                  <Mail className="absolute left-4 top-1/2 transform -translate-y-1/2 text-gray-400 w-5 h-5 transition-colors group-focus-within:text-brand-orange" />
+                  <Mail className="absolute left-4 top-1/2 transform -translate-y-1/2 text-navy-1/60 w-5 h-5 transition-colors group-focus-within:text-brand-orange" />
                   <Input
                     {...field}
                     type="email"
