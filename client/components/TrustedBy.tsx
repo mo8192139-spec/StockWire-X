@@ -294,25 +294,25 @@ export const TrustedByWithData: React.FC = () => {
     {
       id: "11",
       name: "REA Group",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/rea-group.svg",
       tier: "standard",
     },
     {
       id: "12",
       name: "Xero",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/xero.svg",
       tier: "standard",
     },
     {
       id: "13",
       name: "Afterpay",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/afterpay.svg",
       tier: "standard",
     },
     {
       id: "14",
       name: "Seek",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/seek.svg",
       tier: "standard",
     },
     {
