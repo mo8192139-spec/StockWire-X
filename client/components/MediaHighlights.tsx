@@ -9,7 +9,17 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Play, Clock, Eye, ExternalLink, Volume2, Youtube, Music, Linkedin, Video } from "lucide-react";
+import {
+  Play,
+  Clock,
+  Eye,
+  ExternalLink,
+  Volume2,
+  Youtube,
+  Music,
+  Linkedin,
+  Video,
+} from "lucide-react";
 import { useBrand } from "@/lib/brand-tokens";
 
 interface MediaItem {
