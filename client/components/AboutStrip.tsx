@@ -191,15 +191,15 @@ const AboutStrip: React.FC<AboutStripProps> = ({
               </p>
               <div className="flex flex-wrap gap-3 justify-center lg:justify-start">
                 <div className="flex items-center space-x-2 text-sm text-gray-700">
-                  <CheckCircle className="w-4 h-4 text-green-500" />
+                  <CheckCircle className="w-4 h-4 text-brand-orange" />
                   <span>100% Editorial Independence</span>
                 </div>
                 <div className="flex items-center space-x-2 text-sm text-gray-700">
-                  <CheckCircle className="w-4 h-4 text-green-500" />
+                  <CheckCircle className="w-4 h-4 text-brand-orange" />
                   <span>AI-Powered Analysis</span>
                 </div>
                 <div className="flex items-center space-x-2 text-sm text-gray-700">
-                  <CheckCircle className="w-4 h-4 text-green-500" />
+                  <CheckCircle className="w-4 h-4 text-brand-orange" />
                   <span>Real-time ASX Data</span>
                 </div>
               </div>
@@ -210,7 +210,7 @@ const AboutStrip: React.FC<AboutStripProps> = ({
               <div className="flex-shrink-0">
                 <div className="flex items-center space-x-4 p-6 bg-white rounded-xl shadow-sm border border-gray-100">
                   <div className="p-3 bg-blue-100 rounded-lg">
-                    <Award className="w-8 h-8 text-blue-600" />
+                    <Award className="w-6 h-6 text-brand-gold" />
                   </div>
                   <div>
                     <div className="font-subheading text-sm text-gray-700 mb-1">

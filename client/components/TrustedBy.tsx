@@ -187,7 +187,7 @@ const TrustedBy: React.FC<TrustedByProps> = ({
               </div>
               <div className="flex flex-col items-center space-y-2">
                 <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
-                  <TrendingUp className="w-6 h-6 text-blue-500" />
+                  <TrendingUp className="w-6 h-6 text-brand-orange" />
                 </div>
                 <div className="font-subheading text-sm text-navy-1">
                   Real-time Data
@@ -222,70 +222,70 @@ export const TrustedByWithData: React.FC = () => {
     {
       id: "1",
       name: "Commonwealth Bank",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/commonwealth-bank.svg",
       tier: "premium",
       website: "https://commbank.com.au",
     },
     {
       id: "2",
       name: "BHP Group",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/bhp.svg",
       tier: "premium",
       website: "https://bhp.com",
     },
     {
       id: "3",
       name: "CSL Limited",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/csl.svg",
       tier: "premium",
       website: "https://csl.com",
     },
     {
       id: "4",
       name: "Westpac",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/westpac.svg",
       tier: "premium",
       website: "https://westpac.com.au",
     },
     {
       id: "5",
       name: "Rio Tinto",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/rio-tinto.svg",
       tier: "premium",
       website: "https://riotinto.com",
     },
     {
       id: "6",
       name: "ANZ Bank",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/anz.svg",
       tier: "premium",
       website: "https://anz.com.au",
     },
     {
       id: "7",
       name: "Telstra",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/telstra.svg",
       tier: "premium",
       website: "https://telstra.com.au",
     },
     {
       id: "8",
       name: "Woolworths",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/woolworths.svg",
       tier: "premium",
       website: "https://woolworths.com.au",
     },
     {
       id: "9",
       name: "NAB",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/nab.svg",
       tier: "premium",
       website: "https://nab.com.au",
     },
     {
       id: "10",
       name: "Macquarie Group",
-      logoUrl: "/api/placeholder/120/60",
+      logoUrl: "/logos/companies/macquarie.svg",
       tier: "premium",
       website: "https://macquarie.com",
     },
@@ -294,25 +294,25 @@ export const TrustedByWithData: React.FC = () => {
     {
       id: "11",
       name: "REA Group",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/rea-group.svg",
       tier: "standard",
     },
     {
       id: "12",
       name: "Xero",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/xero.svg",
       tier: "standard",
     },
     {
       id: "13",
       name: "Afterpay",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/afterpay.svg",
       tier: "standard",
     },
     {
       id: "14",
       name: "Seek",
-      logoUrl: "/api/placeholder/80/40",
+      logoUrl: "/logos/companies/seek.svg",
       tier: "standard",
     },
     {
