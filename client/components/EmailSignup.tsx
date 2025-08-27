@@ -156,11 +156,11 @@ const EmailSignup: React.FC<EmailSignupProps> = ({
 
                 <div className="flex items-center space-x-8 text-base text-white/80 font-body">
                   <div className="flex items-center space-x-3">
-                    <Star className="w-5 h-5 text-yellow-400 fill-current" />
+                    <Star className="w-5 h-5 text-brand-gold fill-current" />
                     <span>4.8/5 Rating</span>
                   </div>
                   <div className="flex items-center space-x-3">
-                    <TrendingUp className="w-5 h-5 text-green-400" />
+                    <TrendingUp className="w-5 h-5 text-brand-gold" />
                     <span className="font-accent text-brand-gold">250K+</span>
                     <span>Subscribers</span>
                   </div>
