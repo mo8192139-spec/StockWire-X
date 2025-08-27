@@ -187,7 +187,7 @@ const TrustedBy: React.FC<TrustedByProps> = ({
               </div>
               <div className="flex flex-col items-center space-y-2">
                 <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
-                  <TrendingUp className="w-6 h-6 text-blue-500" />
+                  <TrendingUp className="w-6 h-6 text-brand-orange" />
                 </div>
                 <div className="font-subheading text-sm text-navy-1">
                   Real-time Data

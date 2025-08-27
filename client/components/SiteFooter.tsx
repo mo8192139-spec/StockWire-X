@@ -243,7 +243,7 @@ const SiteFooter: React.FC<SiteFooterProps> = ({
               <div className="grid gap-8 md:grid-cols-3">
                 <div className="flex items-center space-x-4">
                   <div className="p-3 bg-white/10 rounded-xl">
-                    <Mail className="w-6 h-6 text-brand-orange" />
+                    <Mail className="w-5 h-5 text-brand-orange" />
                   </div>
                   <div>
                     <div className="font-subheading text-white/80 mb-1">
@@ -327,7 +327,7 @@ const SiteFooter: React.FC<SiteFooterProps> = ({
                   <span>Google Cloud Partner</span>
                 </div>
                 <div className="flex items-center space-x-2 text-sm text-white/70 font-body">
-                  <TrendingUp className="w-5 h-5 text-green-400" />
+                  <TrendingUp className="w-5 h-5 text-brand-orange" />
                   <span>Real-time Data</span>
                 </div>
               </div>
